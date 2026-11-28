@@ -35,7 +35,7 @@ class TestBuildJob(unittest.TestCase):
         self.assertEqual(job["url"], "https://maralogistics.ro/pozitii-disponibile/#elementor-tab-title-7621")
         self.assertEqual(job["cif"], "26214199")
         self.assertEqual(job["status"], "scraped")
-        self.assertNotIn("location", job)
+        self.assertEqual(job["location"], ["Cernica"])
         self.assertRegex(job["date"], r"^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}Z$")
 
 

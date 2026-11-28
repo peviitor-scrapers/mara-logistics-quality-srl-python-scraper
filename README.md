@@ -9,7 +9,7 @@ https://maralogistics.ro/pozitii-disponibile/
 3. The page has no separate link per job, so each job URL is the careers page plus the tab anchor.
 4. Converts the jobs to the peviitor format and, with `--upload`, sends them to the peviitor API.
 
-The ads do not state a city, so `location` is not sent.
+The ads do not state a city, so `location` is the main office: Cernica (Ilfov).
 
 ## Run
     python scraper.py            # dry run, prints the jobs

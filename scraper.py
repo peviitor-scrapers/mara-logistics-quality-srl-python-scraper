@@ -14,6 +14,8 @@ CAREERS_URL = "https://maralogistics.ro/pozitii-disponibile/"
 PAGE_API_URL = "https://maralogistics.ro/wp-json/wp/v2/pages/3625"
 UPLOAD_URL = "https://api.peviitor.ro/v1/scraper/jobs/upload/"
 USER_AGENT = "mara-logistics-quality-srl-python-scraper"
+# The ads do not state a city; the main office is in Cernica (the other office is in Cluj-Napoca)
+LOCATION = ["Cernica"]
 
 # Every job is an Elementor tab: <div id="elementor-tab-title-7621" class="elementor-tab-title ...">Title</div>
 JOB_TAB_PATTERN = r'<div id="(elementor-tab-title-\d+)" class="elementor-tab-title elementor-tab-desktop-title"[^>]*>(.*?)</div>'
@@ -49,6 +51,7 @@ def build_job(tab_id, title):
         "title": title,
         "company": COMPANY,
         "cif": CIF,
+        "location": LOCATION,
         "date": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
         "status": "scraped",
     }
