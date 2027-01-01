@@ -6,5 +6,5 @@
   "location": ["Cernica"],
   "website": ["https://maralogistics.ro"],
   "career": ["https://maralogistics.ro/pozitii-disponibile/"],
-  "scraperFile": "https://github.com/peviitor-scrapers/mara-logistics-quality-srl-python-scraper/actions/workflows/scrape.yml"
+  "scraperFile": "https://github.com/peviitor-scrapers/mara-logistics-quality-srl-python-scraper"
 }
