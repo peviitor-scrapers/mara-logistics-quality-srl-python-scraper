@@ -3,9 +3,15 @@
   "company": "MARA LOGISTICS QUALITY S.R.L.",
   "brand": "MARA Logistics",
   "status": "activ",
-  "location": ["Cernica"],
-  "website": ["https://maralogistics.ro"],
-  "career": ["https://maralogistics.ro/pozitii-disponibile/"],
+  "location": [
+    "Cernica"
+  ],
+  "website": [
+    "https://maralogistics.ro"
+  ],
+  "career": [
+    "https://maralogistics.ro/pozitii-disponibile/"
+  ],
   "scraperFile": "https://github.com/peviitor-scrapers/mara-logistics-quality-srl-python-scraper/actions/workflows/scrape.yml",
   "ownJobUrlPrefix": "https://maralogistics.ro/pozitii-disponibile/"
 }
